@@ -37,9 +37,9 @@
     </developers>
 
     <scm>
-        <connection>scm:git:https://github.com/carrot-jstart/carrot_all.git</connection>
-        <developerConnection>scm:git:https://github.com/carrot-jstart/carrot_all.git</developerConnection>
-        <url>https://github.com/carrot-jstart/carrot_all</url>
+        <connection>scm:git:https://github.com/carrot-jstart/carrot.git</connection>
+        <developerConnection>scm:git:https://github.com/carrot-jstart/carrot.git</developerConnection>
+        <url>https://github.com/carrot-jstart/carrot</url>
         <tag>HEAD</tag>
     </scm>
 
