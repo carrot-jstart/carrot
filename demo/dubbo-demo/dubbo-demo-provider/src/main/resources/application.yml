@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: dubbo-demo
+  cloud:
+    carrot:
+      discovery:
+        server-addr: 192.168.0.23:9848
+        access-token: 123456
+        namespace: public
+        group: DEFAULT_GROUP
+        service: ${spring.application.name}
+        ip: 127.0.0.1
+        port: ${server.port}
+server:
+  port: 8081
+
+dubbo:
+  application:
+    name: ${spring.application.name}-provider
+    qos-enable: false
+    register-mode: interface
+  protocol:
+    name: dubbo
+    port: 2${server.port}
+  registry:
+    address: carrot://192.168.0.23:9848
+    check: false
+    parameters:
+      namespace: public
+      accessToken: 123456
+      group: DEFAULT_GROUP
